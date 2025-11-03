@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins',sans-serif;
+            text-decoration: none;
+            list-style: none;
+        }
+        .header{
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            padding: 35px;
+            background: rgba(51, 50, 50, 0.884);
+            backdrop-filter: blur(10px);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            z-index: 100;
+        }
+        .logo{
+            font-size: 25px;
+            color: white;
+            font-weight: 600;
+            transition: 0.3s ease;
+        }
+        .logo:hover{
+            color: rgb(62, 62, 239);
+            text-shadow: 0 0 25px  rgb(62, 62, 239);
+            transform: scale(1.1);
+        }
+        span{
+            color: blue;
+        }
+        .navbar a{
+            font-size: 20px;
+            color: white;
+            font-weight: 500;
+            margin: 0 20px;
+            border-bottom: 3px solid transparent;
+            transition: 0.3s ease;
+        }
+        .navbar a:hover,
+        .navbar a.active{
+            color: blue;
+            border-bottom: 3px solid blue;
+
+        }
+        .home{
+            width: 100%;
+            min-height: 100vh;
+            background: white;
+            display: flex;
+            align-items: center;
+            gap: 7em;
+            padding: 30px 12% 0;
+        }
+        .home-content{
+            max-width: 800px;
+        }
+        .home-content h3{
+            font-size: 40px;
+        }
+        .home-content h1{
+            font-size: 60px;
+            line-height: 1.2;
+        }
+        .img-box img{
+            border-radius: 50%;
+            width: 400px;
+        }
+    </style>
+</head>
+<body>
+    <header class="header">
+        <a href="#" class="logo"><span>Port</span>Folio.</a>   
+        <nav class="navbar">
+            <a href="#">About</a>
+            <a href="#">Portfolio</a>
+            <a href="#">Projects</a>
+            <a href="#">Education</a>
+             <a href="#">Services</a>
+        </nav>
+         </header>
+         <section class="home">
+            <div class="home-content">
+                <h3>Hello</h3>
+                <h1>I'm <span>Haripriya</span> an AI Fullstack Developer</h1>
+            </div>
+            <div class="img-box">
+                <img src="images/portfolio.jpg">
+            </div>
+         </section>
+</body>
+</html>
